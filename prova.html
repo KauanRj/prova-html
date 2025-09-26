@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prova</title>
+
+    <style>
+        body{
+            margin: 0;
+        }
+        .topo{
+            background-color: rgb(195, 37, 226);
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .topo2{
+            background-color: deeppink;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        input{
+            padding: 0 5px 4px;
+        }
+        h1, i{
+            Color: black;
+        }
+    </style>
+
+</head>
+<body id = "body">
+    <div class="topo">
+        <h1>Lista de compras</h1>
+
+        
+    </div>
+    <div class="topo2">
+        <div>
+            <input / id="produto">
+            <button onclick="adicionar()">adicionar </button>
+        </div>
+        <div>
+            <button onclick="modoclaro()">cor branca</button>
+            <button  onclick="modoescuro()">cor preta</button>
+        </div>
+    </div>
+<div id = " lista">
+   <h1 =  id="tit">Lista de itens para viagem</h1>
+   <ul id="linha">
+    <li id = "novo" >mala</li>
+   </ul>
+    <ul>
+    <li id = "novo1">escova de dente</li>
+   </ul>
+   <ul>
+    <li id = "novo2">pente</li>
+   </ul>
+</div> 
+
+
+<script>
+    function adicionar(){
+
+        let produto = document.getElementById("produto")
+        let lista = document.getElementById("lista")
+        let linha = document.getElementById("linha")
+        let novo = document.getElementById("novo")
+
+        linha.createElement("ul")
+        novo.createElement("li") 
+        
+        
+
+        if (produto != " "){
+          produto.textContent = text
+
+          
+
+              
+         lista.appendChild(linha)
+         linha.appendChild(novo) 
+         novo.appendChild(produto)
+
+        }
+
+        
+    }
+
+    function modoclaro(){
+        let body = document.getElementById("body")
+        let h1 = document.getElementById("tit")
+        let i = document.getElementById("novo")
+        let i2 = document.getElementById("novo1")
+        let i3 = document.getElementById("novo2")
+
+        body.style.backgroundColor = "white"
+        h1.style.color = "black"
+        i.style.color = "black"
+        i2.style.color = "black"
+        i3.style.color = "black"
+    }
+    function modoescuro(){
+       let body = document.getElementById("body")
+       let h1 = document.getElementById("tit")
+       let i = document.getElementById("novo")
+       let i2 = document.getElementById("novo1")
+       let i3 = document.getElementById("novo2")
+
+       body.style.backgroundColor = "black"
+       h1.style.color = "white"
+       i.style.color = "white"
+       i2.style.color = "white"
+       i3.style.color = "white"
+       
+        
+    }
+</script>
+</body>
+
+
+</html>
